@@ -1,0 +1,11 @@
+{
+  "growerId": {
+    "label": "Grower ID",
+    "required": true,
+    "pattern": "^WP-[0-9]{5}$"
+  },
+  "buyingPoint": {
+    "label": "Buying point",
+    "required": true
+  }
+}
