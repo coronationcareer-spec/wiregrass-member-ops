@@ -1,0 +1,5 @@
+WIREGRASS PEANUT CO-OP – DELIVERY TICKET
+Buying point: {{buying_point}}
+GROWER ID: {{grower_id}}
+Gross weight (lb): {{gross_lb}}
+Grade: {{grade}}
